@@ -4,6 +4,8 @@ enum BathroomItemType {
   toilet, // Klozet
   cabinet, // Dolap
   mirror, // Ayna
+  bathtub, // Küvet
+  towelRack, // Havluluk
 }
 
 class BathroomItem {
@@ -92,4 +94,3 @@ class LayoutData {
     };
   }
 }
-
